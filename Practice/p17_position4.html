@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            CSS Position 4
+        </title>
+    </head>
+    <body style="width: 3000px;
+        height: 2000px;">
+        <div class="users">
+            <div>
+                <img class="cat1" src="/IMGS/cat.jpg">
+            </div>
+            <div>
+                <img class="cat2" src="/IMGS/cat2.jpg">
+            </div>
+            <div>
+                <img class="dog" src="/IMGS/dog.jpg">
+            </div>
+        </div>
+        <div class="content">
+            <div class="plus">
+                <div class="text">INFO</div>
+                <div class="text1">+</div>
+            </div>
+            <div class="new"># new-videos</div>
+            <div class="update"># updates</div>
+            <div class="faq"># faq</div>
+        </div>
+    </body>
+</html>
+
+<style>
+    .new,.update,.faq{
+        margin-bottom: 10px;
+        font-size: 16px;
+        color: rgb(150,150,150);
+    }
+    .text1{
+        font-size: 25px;
+        color: rgb(150,150,150);
+        margin-bottom: 10px;
+        margin-right: 4px;
+
+    }
+    .text{
+        font-weight: bold;
+        font-size: 14px;
+        color: rgb(255,255,255);
+        margin-bottom: 10px;
+        
+    }
+    div{
+        font-family: Arial;
+    }
+    .content{
+        display: flex;
+        position: fixed;
+        left: 70px;
+        top:0;
+        bottom: 0;
+        flex-direction: column;
+        padding-left: 15px;
+        padding-top: 10px;
+        padding-right: 10px;
+        background-color: rgb(55, 55, 55);
+        width: 130px;
+        
+    }
+    .plus{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .users{
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top:0;
+        left: 0;
+        bottom: 0;
+        background-color: rgb(33,33,33);
+        padding-left: 10px;
+        padding-top: 10px;
+        padding-right: 10px;
+    }
+    .cat1,.cat2,.dog{
+        height:50px ;
+        width: 50px;
+        object-fit: cover;
+        border-radius: 100%;
+        margin-bottom: 10px;
+    }
+</style>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            CSS Position Absolute
+        </title>
+    </head>
+    <body style="height: 3000px;">
+        <div class="xbutton">
+            X
+        </div>
+        
+        <div class="tab">
+            <div class="time">0:29</div>
+            <div class="xb">X</div>
+        </div>
+
+        <div class="shop">
+            <img src="/IMGS/shopping.webp" class="imgs">
+            <div class="offer">20% OFF</div>
+        </div>
+
+        <div class="shop2">
+            <img src="/IMGS/shopping.webp" class="imgs">
+            <div class="offer">20% OFF</div>
+            <div class="addcart">
+                <button class="cart">Add to Cart</button>
+            </div>
+        </div>
+    </body>
+</html>
+
+<style>
+    .addcart{
+        bottom: 0;
+        right: 0;
+        left: 0;
+        height:80px;
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(255,255,255,0.4);
+    }
+    .cart{
+        background-color: white;
+        color: black;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 7px;
+        padding-bottom: 7px;
+
+    }
+    .offer{
+        position: absolute;
+        background-color: black;
+        color: white;
+        padding-left: 3px;
+        padding-right: 3px;
+        top:10px;
+        right: 0;
+    }
+    .shop{
+        margin-right: 30px;
+    }
+    .shop,.shop2{
+        position: relative;
+        display: inline-block;
+    }
+    .imgs{
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+    }
+    .time{
+        position: absolute;
+        color:white;
+        background-color: black;
+        padding-left: 3px;
+        padding-right: 3px;
+        bottom: 10px;
+        right: 10px;
+    }
+    .xb{
+        font-family: Arial, Helvetica, sans-serif;
+        position: absolute;
+        top:-8px;
+        left: -8px;
+        padding-left: 6px;
+        padding-right: 6px;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        background-color: black;
+        color:white;
+        border-radius: 100%;
+    }
+    .tab{
+        position: fixed;
+        width: 320px;
+        height: 180px;
+        background-color: gray;
+        margin-bottom: 10px;
+        margin-right: 10px;
+        bottom: 0;
+        right: 0;
+    }
+    .xbutton{
+        font-family: Arial, Helvetica, sans-serif;
+        position: absolute;
+        top:10px;
+        right: 10px;
+        padding-left: 6px;
+        padding-right: 6px;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        background-color: black;
+        color:white;
+        border-radius: 100%;
+    }
+</style>

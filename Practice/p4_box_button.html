@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Practice Box Model</title>
+    </head>
+    <body>
+        <button class="back">Back</button>
+        <a class="o">1</a>
+        <a class="o">2</a>
+        <a class="o">3</a>
+        <a class="o">4</a>
+        <a class="o">5</a>
+        <button class="next">Next</button>
+        <br>
+        <button class="stre">Stretch</button>
+        <br>
+        <button class="shad">Shadow-3D</button>
+        <br>
+        <button class="one">One</button>
+        <button class="one">Two</button>
+        <button class="one">Three</button>
+    </body>
+</html>
+
+<style>
+    .back{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        margin-right: 6px;
+        margin-bottom: 20px;
+    }
+
+    .next{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        margin-right: 6px;
+        margin-bottom: 20px;
+    }
+
+    .o{
+        text-decoration: underline;
+        margin-right: 6px;
+        color: purple;
+    }
+
+    .stre{
+        color: white;
+        background-color: green;
+        border:none;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        cursor : pointer;
+        transition: padding-top 1s,
+                    padding-bottom 1s,
+                    padding-left 1s,
+                    padding-right 1s;
+        margin-bottom: 20px;
+    }
+
+    .stre:hover{
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .shad{
+        color:white;
+        background-color: green;
+        border: none;
+        margin-bottom:20px ;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        cursor: pointer;
+        box-shadow: 3px 4px 5px rgba(0,0,0,.3);
+    }
+
+    .shad:active{
+        margin-left:3px;
+        margin-top:4px;
+        box-shadow: none;
+        
+    }
+
+    .one{
+        color:white;
+        background-color: green;
+        border:none;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        margin-right: 10px;
+        margin-left:10px;
+        cursor: pointer;
+        transition: padding 0.15s;
+        transition: margin 0.15s;
+    }
+    .one:hover{
+        padding-right: 20px;
+        padding-left: 20px;
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+</style>

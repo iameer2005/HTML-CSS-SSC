@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            CSS Position Practice
+        </title>
+    </head>
+    <body style="height: 2000px;">
+        <div class="div1">bottom-right</div>
+        <div class="sidebar">right sidebar</div>
+        <div class="covers"></div>
+    </body>
+</html>
+
+<style>
+    .covers{
+        position: fixed;
+        background-color: rgba(0,0,0,0.3);
+        right: 0;
+        left: 0;
+        top: 0;
+        bottom: 0;
+    }
+    .sidebar{
+        position: fixed;
+        right: 0;
+        width: 100px;
+        top:0;
+        bottom: 0;
+        background-color: green;
+        color: white;
+    }
+    .div1{
+        position: fixed;
+        bottom: 20px;
+        right: 200px;
+        background-color: black;
+        color: white;
+    }
+</style>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Nested Flex part 2
+        </title>
+    </head>
+    <body>
+        <div class="master">
+            <div class="inbox">ALL INBOXES</div>
+            <div class="content">
+                    <img class="img" src="/IMGS/cat.jpg">
+                    <div class="con1">
+                        <div class="con2">
+                            <div class="reas">Chewy Promotions</div>
+                            <div class="time"> 4:58 PM</div>
+                        </div>
+                        <div class="info">Biggest sales of the year!</div>
+                        <div class="desc">Hey There! We're writing
+                            to tell you about our...
+                        </div>
+                    </div>
+            </div>
+            <div class="content">
+                <img class="img" src="/IMGS/dog.jpg">
+                <div class="con1">
+                    <div class="con2">
+                        <div class="reas">Best Buy</div>
+                        <div class="time"> 12:32 PM</div>
+                    </div>
+                    
+                    <div class="info">Your Best Buy eReceipt</div>
+                    <div class="desc">Thank you for shopping at Best Buy, here is...
+                    </div>
+                </div>
+        </div>
+        <div class="content">
+            <img class="img" src="/IMGS/cat2.jpg">
+            <div class="con1">
+                <div class="con2">
+                    <div class="reas">Netflix</div>
+                    <div class="time"> 09:00 AM</div>
+                </div>
+                
+                <div class="info">Here's what's coming soon to Netflix</div>
+                <div class="desc">Brand new movies and shows, old favorites...
+                </div>
+            </div>
+    </div>
+        </div>
+    </body>
+</html>
+
+<style>
+    .time{
+        font-size: 14px;
+        color:rgb(120, 120, 120);
+    }
+    .desc{
+        margin-left: 10px;
+        color:rgb(120, 120, 120);
+    }
+    .reas{
+        margin-left: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 3px;
+
+    }
+    .info{
+        margin-left: 10px;
+        font-weight: bold;
+        margin-bottom: 3px;
+    }
+    .master{
+        box-shadow: 0 0 3px rgba(0,0,0,0.4);
+        padding-top: 10px;
+        padding-left: 13px;
+        padding-bottom: 10px;
+        padding-right: 10px;
+        width: 400px;
+        border-radius: 2px;
+    }
+    .inbox{
+        color: rgb(120, 120, 120);
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+    .con1{
+        flex:1;
+    }
+    .con2{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .img{
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 100%;
+    }
+    div{
+        font-family: Arial;
+    }
+    .master.con1{
+        display: flex;
+        flex-direction: column ;
+    }
+    .content{
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 15px;
+    }
+</style>

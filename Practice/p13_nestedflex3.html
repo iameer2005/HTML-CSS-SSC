@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Nested Flex Part 3</title>
+    </head>
+    <body>
+        <div class="main">
+            <div class="header">
+                <div class="picture">
+                    <img class="pic" src="/IMGS/cat.jpg">
+                </div>
+                <div class="content">
+                    <div class="uname">supersimple.dev <span class="tname">
+                        @SuperSimpleDev
+                    </span></div>
+                    <div class="desc">
+                        What is backend web Development?
+                        A complete overview. New video is up!
+                    </div>
+                </div>
+                
+            </div>
+            <div class="footer">
+                <div class="link">
+                    <div class="yimg"></div>
+                </div>
+                <div class="text">
+                    <div class="ylink">
+                        youtube.com
+                    </div>
+                    <div class="desc1">
+                        Backend web development - a 
+                        complete overview (2021)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+
+<style>
+    .desc1{
+        margin-left: 10px;
+        margin-top: 10px;
+        width: 250px;
+    }
+    .ylink{
+        margin-top: 10px;
+        margin-left: 10px;
+        color:rgb(80, 80, 80);
+    }
+    .yimg{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(200,200,200);
+    }
+    .footer{
+        width: 350px;
+        overflow: hidden;
+        border-radius: 15px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: rgb(220,220,220);
+    }
+    .footer{
+        display: flex;
+        margin-top: 15px;
+        flex-direction: row;
+        margin-left: 60px;
+    }
+    .desc{
+        margin-top: 10px;
+        width: 350px ;
+    }
+    .uname{
+        font-weight: bold;
+    }
+    .tname{
+        color:gray;
+        font-weight: normal;
+    }
+    .content{
+        margin-left: 10px;
+    }
+    div{
+        font-family: Arial;
+    }
+    .header{
+        display: flex;
+        flex-direction: row;
+    }
+    .pic{
+        height: 50px;
+        width: 50px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 100%;
+    }
+    .main,.content{
+        display: flex;
+        flex-direction: column;
+    }
+</style>

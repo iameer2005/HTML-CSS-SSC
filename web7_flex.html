@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Flex Layout
+        </title>
+    </head>
+    <body>
+        <div style="display: flex;
+        flex-direction: row;
+        margin-bottom: 30px;
+        ">
+            <div style="background-color: lightblue;
+            width: 200px;">
+                div 1
+            </div>
+            <div style="width: 75px;
+            background-color: lightpink;">
+                div 2
+            </div>
+        </div>
+        <div style="display: flex;
+        flex-direction: row;
+        margin-bottom: 30px;
+        ">
+            <div style="background-color: lightblue;
+            width: 50px;">
+            item1
+            </div>
+            <div style="flex:1;
+            width: 75px;
+            background-color: lightpink;">
+                item2
+            </div>
+            <div style="background-color: lightblue;
+            width: 75px;">item3</div>
+        </div>
+        <div style="display: flex;
+        flex-direction: row;
+        margin-bottom: 30px;
+        justify-content: space-between;
+        ">
+            <div style="background-color: lightblue;">
+            item1
+            </div>
+            <div style="
+            background-color: lightpink;">
+                item2
+            </div>
+            <div style="background-color: lightblue;">
+                item3</div>
+            <div style="background-color: lightpink;">
+                item4</div>
+        </div>
+        <div style="display: flex;
+        flex-direction: row;
+        margin-bottom: 30px;
+        border-width: 1px;
+        border-color: gray;
+        border: solid;
+        justify-content: space-between;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        ">
+            <div style="background-color: lightblue;">
+            item1
+            </div>
+            <div style="
+            background-color: lightpink;">
+                item2
+            </div>
+        </div>
+
+        <div class="homepage">
+            <div class="ho">
+                <p>Home</p>
+                <p class="num1">14</p>
+            </div>
+            <div class="no">
+                <p>Notifications</p>
+                <p class="num2">3</p>
+            </div>
+            <div class="me">
+                <p>Messages</p>
+                <p class="num3">5</p>
+            </div>
+        </div>
+    </body>
+</html>
+
+<style>
+    p{
+        font-family: Arial;
+        margin-top: 0;
+        margin-bottom: 0;
+
+    }
+    .homepage{
+        width:350px;
+        box-shadow: 0 0 3px rgba(0,0,0,.8);
+        border-radius: 4px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+    }
+    .ho,.no,.me{
+        padding-left: 7px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 17px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .num1{
+        background-color: rgb(49, 109, 245);
+        color:white;
+        padding-top:3px;
+        padding-bottom: 3px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-radius: 20px;
+    }
+    .num2{
+        background-color: rgb(49, 109, 245);
+        color:white;
+        padding-top:3px;
+        padding-bottom: 3px;
+        padding-left: 10px;
+        padding-right: 10px;
+        width: 15px;
+        text-align: center;
+        border-radius: 14px;
+    }
+    .num3{
+        background-color: rgb(49, 109, 245);
+        color:white;
+        padding-top:3px;
+        padding-bottom: 3px;
+        padding-left: 10px;
+        padding-right: 10px;
+        width: 15px;
+        text-align: center;
+        border-radius: 14px;
+    }
+</style>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            CSS Position Practice
+        </title>
+    </head>
+    <body style="height: 2000px;
+                width: 3000px;">
+        <div class="sidebar">right sidebar</div>
+        <div class="modal_overlay">
+            <div class="content">
+                <div class="demo">
+                    <div class="modal">Modal Title</div>
+                    <div style="margin-bottom: 10px ;
+                                font-size: 18px;
+                    ">This is a Modal</div>
+                    <div>
+                        <button>Close</button>
+                    </div>
+                </div>
+                </div>
+                
+            
+        </div>
+    </body>
+</html>
+
+<style>
+    .modal{
+        font-size: 30px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .demo{
+        width: 300px;
+    }
+    div{
+        font-family: Arial;
+    }
+    .content{
+        width: 400px;
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        padding-top: 10px ;
+        padding-left: 10px;
+        padding-bottom: 10px;
+        border-radius: 7px;
+        
+    }
+    .modal_overlay{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position:fixed;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        left:0;
+        background-color: rgba(0,0,0,.6);
+
+    }
+    .sidebar{
+        width: 100px;
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        background-color: green;
+        color: white;
+    }
+</style>

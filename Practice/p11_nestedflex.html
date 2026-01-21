@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Nested Flex Practice
+        </title>
+    </head>
+
+    <body>
+        <div class="first">
+            <div class="second" style="
+                width: 100px;
+                background-color: lightpink;">
+                <div style="background-color: black; color: white;">item1</div>
+            </div>
+            <div class="de" style="width: 200px;
+            background-color: lightblue;">
+            </div>
+        </div>
+
+        <div class="bee">
+            <div class="a" style="
+                width: 100px;
+                background-color: lightpink;">
+            </div>
+            <div class= "b" style="
+            width: 200px;
+            background-color: lightblue;">
+                <div>row1</div>
+                <div class="c">
+                    <div class="d">row2</div>
+                    <div class="d">row3</div>
+                </div>
+                
+            </div>
+        </div>
+    </body>
+</html>
+
+<style>
+    .d{
+        background-color: black;
+        color: white;
+    }
+    .a,.b{
+        padding-top: 20px;
+        padding-bottom: 20px;
+        padding-right: 30px;
+    }
+    .bee{
+        display: flex;
+        flex-direction: row; 
+        margin-bottom: 200px;
+    }
+    .c{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; 
+    }
+    .first{
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 100px;
+    }
+    .second{
+        display: flex;
+        justify-content: center;
+
+    }
+    .second,.de{
+        padding-top: 20px;
+        padding-bottom: 20px;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+</style>
